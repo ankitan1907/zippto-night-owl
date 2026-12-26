@@ -16,7 +16,7 @@ Bengaluru and Mumbai are closest to break-even, while Hyderabad and Gurugram con
 
 ## 🔗 Project Links
 
-- **Live Dashboard:** [PASTE YOUR STREAMLIT CLOUD URL HERE]
+- **Live Dashboard:** https://zippto-night-owl-hxnagnj2hrqt9jrrvcramb.streamlit.app
 - **Project Report & CFO Memo:** [PASTE YOUR GOOGLE DOC / NOTION URL HERE]
 
 ---
