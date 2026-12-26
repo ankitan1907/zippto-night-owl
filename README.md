@@ -17,7 +17,7 @@ Bengaluru and Mumbai are closest to break-even, while Hyderabad and Gurugram con
 ## 🔗 Project Links
 
 - **Live Dashboard:** https://zippto-night-owl-hxnagnj2hrqt9jrrvcramb.streamlit.app
-- **Project Report & CFO Memo:** [PASTE YOUR GOOGLE DOC / NOTION URL HERE]
+- **Project Report & CFO Memo:** https://docs.google.com/document/d/1W88GlSw8TP-5yRExFs54DvbFmOWZ1eiPSdNaLbo2NWM/edit?usp=sharing
 
 ---
 
@@ -54,7 +54,7 @@ Zippto-Night-Owl/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ankitan1907/zippto-night-owl.git
 cd Zippto-Night-Owl
 ```
 
