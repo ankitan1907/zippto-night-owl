@@ -1,0 +1,13 @@
+Q,Metric,Answer
+Q1,Total delivered orders,"316,981"
+Q2,Net GMV by city since launch,"Bengaluru ₹32,123,772; Mumbai ₹29,164,027; Gurugram ₹17,017,373; Hyderabad ₹16,815,853"
+Q3,Night share since launch,16.89%
+Q4,Night vs day AOV,₹475.08 vs ₹575.30
+Q5,On-time % (night vs day),80.31% vs 66.58% (promise 15 vs 10 min)
+Q6,Contribution/order (night vs day),−₹24.36 vs +₹94.88
+Q7,Worst city by CM/order,Hyderabad −₹54.67/order
+Q8,Night repeat rate,"85.72% (7,687/8,968)"
+Q9,Refund rate (night vs day),2.72% vs 1.81%
+Q10,Duplicate transaction rows removed,"3,685 (after test rows excluded)"
+Q11,Rows with UTC timestamps,"102,224"
+Q12,Free-delivery lift (orders/user),+14.85%
